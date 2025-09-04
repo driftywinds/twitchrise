@@ -1,10 +1,7 @@
 import os
 import time
 import requests
-from dotenv import load_dotenv
 from apprise import Apprise
-
-load_dotenv()
 
 # === Load Configuration ===
 CLIENT_ID = os.getenv("TWITCH_CLIENT_ID")
