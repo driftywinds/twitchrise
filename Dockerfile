@@ -9,4 +9,4 @@ COPY head.py .
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-CMD ["/usr/bin/python3", "head.py"]
+CMD ["/usr/local/bin/python3", "head.py"]
