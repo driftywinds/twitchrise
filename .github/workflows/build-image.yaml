@@ -1,6 +1,8 @@
 ---
 # yamllint disable rule:line-length
 # yamllint disable rule:truthy
+name: Build and Push OCI Image
+
 on:
   workflow_dispatch:
   push:
