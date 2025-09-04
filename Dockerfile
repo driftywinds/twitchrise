@@ -1,15 +1,12 @@
-FROM python:3.11-slim
+FROM python:3.13.7-alpine
 
 ENV PYTHONUNBUFFERED=1
-
 WORKDIR /app
 
 # Install dependencies
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
-
-# Copy the Python script only
 COPY head.py .
 
-# Entrypoint
-CMD ["python3", "head.py"]
+RUN pip install --no-cache-dir -r requirements.txt
+
+CMD ["/usr/local/bin/python3", "head.py"]
