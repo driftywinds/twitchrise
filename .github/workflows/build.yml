@@ -1,4 +1,4 @@
-name: Build and Push interim to GHCR
+name: Build and Push twitchrise to GHCR
 
 on:
   workflow_dispatch:
